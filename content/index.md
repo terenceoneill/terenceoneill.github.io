@@ -7,6 +7,7 @@ I'm a business librarian at Michigan State University, you can view my staff pag
 
 Page links:
 - [[Teaching Materials]]
+- [[Blog]]
 
 Professional links:
 - ORCiD https://orcid.org/0000-0003-4136-5973
